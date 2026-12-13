@@ -7,6 +7,7 @@
   padding-bottom: env(safe-area-inset-bottom, 0px);
 }
 html, body {
+  
   height: 100%; margin: 0; background: var(--bg); color: var(--fg); overflow: hidden;
   /* telefon: sahifa surilmasin, zoom bo'lmasin, tanlash va tegish belgisi chiqmasin */
   overscroll-behavior: none;
